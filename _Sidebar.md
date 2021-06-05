@@ -4,4 +4,4 @@
   * [[GUIs]]
     * [[Normal GUI]]
     * [[Paged GUI]]
-  * [[Structures]]
+  * [[Structure]]
