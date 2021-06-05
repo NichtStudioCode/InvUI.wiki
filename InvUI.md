@@ -17,3 +17,13 @@ Maven:
     </dependency>
 </dependencies>
 ```
+
+Gradle:
+```gradle
+repositories {
+    maven { url = uri("https://jitpack.io") }
+}
+
+dependencies {
+    implementation "com.github.NichtStudioCode:InvUI:VERSION"
+}
