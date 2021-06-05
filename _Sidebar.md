@@ -1,5 +1,5 @@
 ### Pages
-* [[InvUI]]
+* [[Home]]
   * [[InvUI Basics]]
   * [[GUIs]]
     * [[Normal GUI]]
