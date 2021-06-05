@@ -1,4 +1,3 @@
-## Paged GUI
 A PagedGUI is an instance of Controllable. This means that it can contain one or multiple ControlItems, which would be the page forward and backwards buttons in this case.
 
 First, we'll need to create an Item for going a page back:
