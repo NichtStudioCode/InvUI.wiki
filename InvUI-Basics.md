@@ -49,7 +49,7 @@ Structure structure = new Structure("" +
 gui.applyStructure(structure);
 ```
 
-## Items in GUIs
+# Items in GUIs
 So now that you know how to create GUIs, you'll need to add UI Elements (`Items`) to them.
 I have already shown one type of `Item`, the `SimpleItem`.
 
