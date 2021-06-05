@@ -8,7 +8,7 @@ GUIs cannot display anything to a player, a Window is used for that.
 
 # Different types of GUIs
 
-There are different four GUI types available:
+There are four different GUI types available:
 * [[Normal GUI]]
 * [[Paged GUI]]
 * Scroll
