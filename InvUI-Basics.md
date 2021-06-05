@@ -1,3 +1,5 @@
+This page explains the basics of InvUI - how to create a GUI and how to add Items to it.
+
 # GUIs and Windows
 To display an inventory to a player you need two things: a GUI and a Window.
 
