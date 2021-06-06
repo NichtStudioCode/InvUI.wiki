@@ -25,5 +25,5 @@ repositories {
 }
 
 dependencies {
-    implementation "com.github.NichtStudioCode:InvUI:VERSION"
+    implementation group: "com.github.NichtStudioCode", name: "InvUI", version: "VERSION"
 }
