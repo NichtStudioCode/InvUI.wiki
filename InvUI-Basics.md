@@ -1,6 +1,6 @@
 Displaying an inventory to a player requires two things: a [[GUI|GUIs]] and a Window
 <br>
-The GUI contains all UI Elements (Items), while a Window that actually displays it to a user and is directly tied to a bukkit inventory.
+The GUI contains all UI Elements (Items), while a Window actually displays it to a user and is directly tied to a bukkit inventory.
 <br>
 Not tying the GUI to a specific inventory type (like Chest, Dropper, Hopper or Anvil) allows for a much more flexible usage as well as nested GUIs, which can be very helpful when you're trying to create a more complex menu.
 
