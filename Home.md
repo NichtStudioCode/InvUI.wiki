@@ -1,1 +1,1 @@
-InvUI Wiki - Work in Progress
+InvUI is still WIP and not meant to be used yet.
