@@ -1,4 +1,3 @@
-## How do Items work?
 In InvUI, the UI Elements are just called Items.<br>
 Every item has an ``ItemProvider`` which returns ``ItemStacks`` based on player UUIDs. This behavior allows for easy localization of UI Elements, as you just need to inherit from ``ItemProvider`` and implement your localization code there.<br>
 Unlike other inventory libraries, InvUI does not redraw items every tick. To trigger an update, call ``item.notifyWindows();``. This will notify all ``Windows`` that are currently displaying that ``Item`` to call ``Item#getItemProvider`` and ``ItemProvider#getFor`` and display the updated item to their viewer.
