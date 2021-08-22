@@ -42,8 +42,8 @@ gui.fillRectangle(x, y, width, virtualInventory, replace); // fills a rectangle 
 ```
 
 # Background Item
-Every GUI can also have an ItemBuilder as the background. This background Item will be shown when there is nothing occupying that slot. It can be useful for dealing with a Paged GUIs if you don't want any blank spots in your inventory.
+Every GUI can also have an ``ItemProvider`` as the background. This background Item will be shown when there is nothing occupying that slot. It can be useful for dealing with paged GUIs if you don't want any blank spots in your inventory.
 You can set the background via:
 ```java
-gui.setBackground(itemBuilder);
+gui.setBackground(itemProvider);
 ```
