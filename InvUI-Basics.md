@@ -1,13 +1,13 @@
 Displaying an inventory to a player requires two things: a [[GUI|GUIs]] and a Window
 <br>
-The GUI contains all UI Elements (Items), while a Window actually displays it to a user and is directly tied to a bukkit inventory.
+The GUI contains all UI Elements ([[Items]]), while a Window actually displays it to a user and is directly tied to a Bukkit inventory.
 <br>
 Not tying the GUI to a specific inventory type (like Chest, Dropper, Hopper or Anvil) allows for a much more flexible usage as well as nested GUIs, which can be very helpful when you're trying to create a more complex menu.
 
 ## Creating a GUI with the GUIBuilder
 This is a little example of how you would go about creating a GUI using the GUIBuilder:
 ```java
-GUI gui = new GUIBuilder(GUIType.NORMAL, 9, 4)
+GUI gui = new GUIBuilder<>(GUIType.NORMAL, 9, 4)
     .setStructure("" +
         "# # # # # # # # #" +
         "# . . . . . . . #" +
@@ -61,7 +61,7 @@ public class CountItem extends BaseItem {
     private int count;
     
     @Override
-    public ItemBuilder getItemBuilder() {
+    public ItemProvider getItemProvider() {
         return new ItemBuilder(Material.DIAMOND).setDisplayName("Count: " + count);
     }
     
@@ -78,9 +78,10 @@ public class CountItem extends BaseItem {
     
 }
 ```
-The `notifyWindows` call is very important. It will tell all Windows that are currently displaying that Item to redraw it. They will call the `getItemBuilder` method and display the new ItemStack to the Player.
+The `notifyWindows` call is very important. It will tell all Windows that are currently displaying that Item to redraw it. They will call the `getItemProvider` method and display the new ItemStack to the Player.
 
 After adding the Item to the GUI as described above, it will look like this:
 
 ![](https://i.imgur.com/bTEFRqc.gif)
 
+**For more information about UI Items in InvUI, visit the [[Items]] page.**
