@@ -2,7 +2,7 @@ Just a normal GUI without any special functionality. This example shows how to c
 
 ```java
 Item border = new SimpleItem(new ItemBuilder(Material.BLACK_STAINED_GLASS_PANE))
-GUI gui = new GUIBuilder(GUIType.NORMAL, 9, 4)
+GUI gui = new GUIBuilder<>(GUIType.NORMAL, 9, 4)
     .setStructure("" +
         "# # # # # # # # #" +
         "# . . . . . . . #" +
