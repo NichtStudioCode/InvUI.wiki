@@ -4,14 +4,14 @@ Maven:
 ```xml
 <repositories>
     <repository>
-        <id>jitpack.io</id>
-        <url>https://jitpack.io</url>
+        <id>xenondevs</id>
+        <url>https://repo.xenondevs.xyz/releases</url>
     </repository>
 </repositories>
 
 <dependencies>
     <dependency>
-        <groupId>com.github.NichtStudioCode.InvUI</groupId>
+        <groupId>de.studiocode.invui</groupId>
         <artifactId>InvUI</artifactId>
         <version>VERSION</version>
     </dependency>
@@ -20,10 +20,10 @@ Maven:
 Gradle:
 ```gradle
 repositories {
-    maven { url = uri("https://jitpack.io") }
+    maven { url = uri("https://repo.xenondevs.xyz/releases") }
 }
 
 dependencies {
-    implementation "com.github.NichtStudioCode.InvUI:InvUI:VERSION"
+    implementation "de.studiocode.invui:InvUI:VERSION"
 }
 ```
